@@ -1,4 +1,6 @@
-\# Mini-annuaire étudiant de l'UNSTIM - Exercice AICE
+# Mini-annuaire étudiant de l'UNSTIM-Exercice AICE
+
+Ici, c'est l'UNSTIM et on avance scientifiquement
 
 
 
