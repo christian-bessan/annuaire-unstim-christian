@@ -1,4 +1,4 @@
-\# Mini-annuaire étudiant de l'UNSTIM
+\# Ici , c'est l'UNSTIM et on avance scientifiquement
 
 
 
@@ -18,6 +18,4 @@
 
 * Service chargé des inscriptions et des dossiers académiques
 * Informe les étudiants sur les démarches administratives.
-
-
 
